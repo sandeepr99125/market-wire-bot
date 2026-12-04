@@ -1,41 +1,41 @@
 {
   "nifty": {
     "label": "NIFTY 50",
-    "value": 25743.85,
-    "change_pct": 0.37,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 25695.95,
+    "change_pct": 0.19,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sensex": {
     "label": "SENSEX",
-    "value": 84118.17,
-    "change_pct": 0.9,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 83983.17,
+    "change_pct": 0.74,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "gold": {
     "label": "Gold (Spot)",
-    "value": 3670.6,
-    "change_pct": -2.66,
+    "value": 3669.9,
+    "change_pct": -2.68,
     "unit": "$/oz",
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "silver": {
     "label": "Silver (Spot)",
-    "value": 43.55,
-    "change_pct": -6.11,
+    "value": 43.59,
+    "change_pct": -6.01,
     "unit": "$/oz",
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "crude": {
     "label": "Crude (Brent)",
-    "value": 89.69,
-    "change_pct": -0.64,
+    "value": 89.75,
+    "change_pct": -0.58,
     "unit": "$/bbl",
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "usd_inr": {
     "label": "USD/INR",
     "value": 92.97,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "fii": {
     "label": "FII",
@@ -51,66 +51,66 @@
   },
   "gold_inr_approx": {
     "label": "Gold \u20b9/10g (approx)",
-    "value": 109716,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 109695,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "silver_inr_approx": {
     "label": "Silver \u20b9/kg (approx)",
-    "value": 130173,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 130308,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_bank": {
     "label": "Nifty Bank",
-    "value": 64183.2,
-    "change_pct": 1.43,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 64033.15,
+    "change_pct": 1.2,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_it": {
     "label": "Nifty IT",
-    "value": 32868.25,
-    "change_pct": 1.77,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 32787.85,
+    "change_pct": 1.52,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_metal": {
     "label": "Nifty Metal",
-    "value": 11734.7,
-    "change_pct": -0.75,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 11716.85,
+    "change_pct": -0.9,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_auto": {
     "label": "Nifty Auto",
-    "value": 27943.35,
-    "change_pct": -0.66,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 27880.15,
+    "change_pct": -0.88,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_pharma": {
     "label": "Nifty Pharma",
-    "value": 29796.25,
-    "change_pct": -0.32,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 29726.9,
+    "change_pct": -0.55,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_fmcg": {
     "label": "Nifty FMCG",
-    "value": 49187.3,
-    "change_pct": 0.79,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 49128.6,
+    "change_pct": 0.67,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_energy": {
     "label": "Nifty Energy",
-    "value": 36974.75,
-    "change_pct": -0.76,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 36911.8,
+    "change_pct": -0.93,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_realty": {
     "label": "Nifty Realty",
-    "value": 947.85,
-    "change_pct": -0.63,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 942.05,
+    "change_pct": -1.24,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   },
   "sector_psu_bank": {
     "label": "Nifty PSU Bank",
-    "value": 9584.1,
-    "change_pct": 1.81,
-    "fetched_at": "2026-12-04T06:15:42.416830+00:00"
+    "value": 9553.6,
+    "change_pct": 1.49,
+    "fetched_at": "2026-12-04T06:31:03.704247+00:00"
   }
 }
