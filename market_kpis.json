@@ -3,114 +3,114 @@
     "label": "NIFTY 50",
     "value": 25309.9,
     "change_pct": 0.14,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sensex": {
     "label": "SENSEX",
     "value": 82115.24,
     "change_pct": -0.08,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "gold": {
     "label": "Gold (Spot)",
     "value": 3593.7,
     "change_pct": 1.7,
     "unit": "$/oz",
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "silver": {
     "label": "Silver (Spot)",
-    "value": 42.59,
-    "change_pct": 4.99,
+    "value": 42.77,
+    "change_pct": 5.43,
     "unit": "$/oz",
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "crude": {
     "label": "Crude (Brent)",
-    "value": 89.95,
-    "change_pct": 6.68,
+    "value": 89.99,
+    "change_pct": 6.72,
     "unit": "$/bbl",
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "usd_inr": {
     "label": "USD/INR",
     "value": 93.53,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "fii": {
     "label": "FII",
     "net_value_cr": 1492.62,
     "date": "31-Dec-2026",
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "dii": {
     "label": "DII",
     "net_value_cr": 1282.5,
     "date": "31-Dec-2026",
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "gold_inr_approx": {
     "label": "Gold \u20b9/10g (approx)",
     "value": 108065,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "silver_inr_approx": {
     "label": "Silver \u20b9/kg (approx)",
-    "value": 128086,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "value": 128612,
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_bank": {
     "label": "Nifty Bank",
     "value": 62959.55,
     "change_pct": 0.17,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_it": {
     "label": "Nifty IT",
     "value": 32097.05,
     "change_pct": 1.09,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_metal": {
     "label": "Nifty Metal",
     "value": 11298.2,
     "change_pct": -0.14,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_auto": {
     "label": "Nifty Auto",
     "value": 28129.65,
     "change_pct": 0.62,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_pharma": {
     "label": "Nifty Pharma",
     "value": 31290.4,
     "change_pct": -1.29,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_fmcg": {
     "label": "Nifty FMCG",
     "value": 47206.85,
     "change_pct": -0.71,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_energy": {
     "label": "Nifty Energy",
     "value": 36065.6,
     "change_pct": 0.01,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_realty": {
     "label": "Nifty Realty",
     "value": 934.55,
     "change_pct": 2.01,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   },
   "sector_psu_bank": {
     "label": "Nifty PSU Bank",
     "value": 9123.75,
     "change_pct": -0.01,
-    "fetched_at": "2026-12-31T17:15:59.657149+00:00"
+    "fetched_at": "2026-12-31T17:31:00.424067+00:00"
   }
 }
